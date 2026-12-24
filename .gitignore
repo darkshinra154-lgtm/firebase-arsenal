@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+secrets/
+*service-account*.json
+google-services.json
+GoogleService-Info.plist
+firebase-web-config.json
+.config/
+.DS_Store
+npm-debug.log*

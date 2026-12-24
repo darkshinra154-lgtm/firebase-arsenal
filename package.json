@@ -1,0 +1,44 @@
+{
+  "name": "firebase-arsenal",
+  "version": "1.0.0",
+  "description": "A reusable Node.js toolkit and CLI for Firebase project management and server-side Firebase administration.",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./oauth": "./src/auth/google-oauth.js"
+  },
+  "bin": {
+    "fbx": "./src/cli.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./src/cli.js",
+    "test": "node --test",
+    "check": "node --check ./src/index.js && node --check ./src/cli.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "commander": "^14.0.0",
+    "firebase-admin": "^14.7.0",
+    "google-auth-library": "^10.0.0"
+  },
+  "keywords": [
+    "firebase",
+    "firebase-admin",
+    "firebase-management",
+    "google-cloud",
+    "termux",
+    "nodejs",
+    "firestore",
+    "realtime-database",
+    "firebase-authentication"
+  ],
+  "license": "MIT"
+}
